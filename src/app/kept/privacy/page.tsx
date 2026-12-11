@@ -17,7 +17,7 @@ export default function PrivacyPage() {
         </Link>
 
         <h1 className="mt-10 text-4xl font-bold tracking-[-0.035em] sm:text-5xl">Privacy Policy</h1>
-        <p className="mt-3 text-sm text-[#7a6b61]">Last updated: 2026-11-23</p>
+        <p className="mt-3 text-sm text-[#7a6b61]">Last updated: 2026-12-11</p>
 
         <div className="mt-10 space-y-8 text-lg leading-8 text-[#4a3f38]">
           <section>
@@ -31,6 +31,10 @@ export default function PrivacyPage() {
               From version 1.1, Kept sends crash reports, and anonymous stats about how it&apos;s used
               where you allow them. Neither ever includes your habits or your name, and you can turn
               either off in Settings › Privacy.
+            </p>
+            <p className="mt-4">
+              From version 1.15, on iPhone and iPad, you can vote on ideas for Kept and suggest your
+              own in Settings › Ideas. What you send there is kept with a random ID, never your name.
             </p>
           </section>
 
@@ -89,6 +93,31 @@ export default function PrivacyPage() {
             <p>
               Reminders are local notifications, scheduled on your device. Kept asks for permission to
               send them, and you can change that at any time in your device&apos;s settings.
+            </p>
+          </section>
+
+          <section>
+            <h2 className="mb-2 text-2xl font-semibold text-[#1f1a17]">Ideas</h2>
+            <p>
+              On iPhone and iPad, Settings › Ideas shows a board where you can vote on what Kept does
+              next and suggest ideas, one vote per device. The board runs on our server at
+              ideas.quadcodes.dev, on Cloudflare. Reading it stores nothing.
+            </p>
+            <p className="mt-4">
+              When you vote, suggest an idea or report one, the board keeps what you sent, with a
+              random ID that Kept makes on your device, the app&apos;s version, whether it&apos;s an
+              iPhone or an iPad, and the country Cloudflare sees the request come from. It never gets
+              your name, your habits, your device&apos;s name or your IP address. An idea you suggest
+              is public on the board once we approve it, with nothing that points to you.
+            </p>
+            <p className="mt-4">
+              Once you&apos;ve voted or suggested something, and only while anonymous stats are on,
+              Kept also tells the board on each day you open it, so we can see how many voters still
+              use Kept. The board keeps those days for 90 days.
+            </p>
+            <p className="mt-4">
+              You choose to send all of this, by voting or posting. If you&apos;d like an idea you
+              suggested removed, get in touch (see below).
             </p>
           </section>
 
