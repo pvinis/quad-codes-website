@@ -17,15 +17,16 @@ export default function PrivacyPage() {
         </Link>
 
         <h1 className="mt-10 text-4xl font-bold tracking-[-0.035em] sm:text-5xl">Privacy Policy</h1>
-        <p className="mt-3 text-sm text-[#7a6b61]">Cropped · Last updated: 2026-12-19</p>
+        <p className="mt-3 text-sm text-[#7a6b61]">Cropped · Last updated: 2026-12-23</p>
 
         <div className="mt-10 space-y-8 text-lg leading-8 text-[#4a3f38]">
           <section>
             <h2 className="mb-2 text-2xl font-semibold text-[#1f1a17]">Summary</h2>
             <p>
-              Cropped doesn&apos;t collect anything about you. It has no account, no ads and no
-              tracking, and it doesn&apos;t connect to any server of ours. Your screenshots and crops
-              stay on your iPhone.
+              Cropped from the App Store doesn&apos;t collect anything about you. It has no account,
+              no ads and no tracking, and it doesn&apos;t connect to any server of ours. The TestFlight
+              beta counts how it&apos;s used, see below. Your screenshots and crops stay on your
+              iPhone.
             </p>
           </section>
 
@@ -36,7 +37,8 @@ export default function PrivacyPage() {
             <p>
               Cropped reads the screenshots and screen recordings you crop, finds the post in them,
               and saves the crop to your Photos. All of that runs on the phone itself, and so does any
-              AI it uses, like Apple&apos;s on-device model. Nothing is uploaded.
+              AI it uses, like Apple&apos;s on-device model. Your screenshots and crops are never
+              uploaded.
             </p>
             <p className="mt-4">
               It keeps your settings and how many free crops you&apos;ve used this week, on the phone.
@@ -60,6 +62,19 @@ export default function PrivacyPage() {
           </section>
 
           <section>
+            <h2 className="mb-2 text-2xl font-semibold text-[#1f1a17]">The TestFlight beta</h2>
+            <p>
+              This beta counts how the app is used: opens, crops started and finished, and which
+              options were on. No screenshots, no text from them, nothing that names you. The App
+              Store version sends nothing.
+            </p>
+            <p className="mt-4">
+              The counts go to PostHog, on servers in the EU, under a random number made for each
+              install. We don&apos;t keep IP addresses. You can turn it off in Settings › Testing.
+            </p>
+          </section>
+
+          <section>
             <h2 className="mb-2 text-2xl font-semibold text-[#1f1a17]">The purchase</h2>
             <p>
               Cropped for life is bought through the App Store. Apple handles the payment and tells
@@ -79,11 +94,11 @@ export default function PrivacyPage() {
           <section>
             <h2 className="mb-2 text-2xl font-semibold text-[#1f1a17]">Ads and tracking</h2>
             <p>
-              Cropped has no ads and doesn&apos;t track you. It sends nothing, so nothing is linked to
-              you or combined with data from other companies. If you&apos;ve chosen to share analytics
-              with app developers in your iPhone&apos;s settings, Apple may send us crash reports. If
-              you test a beta through TestFlight, Apple passes on the feedback and crash reports you
-              choose to send.
+              Cropped has no ads and doesn&apos;t track you. The App Store version sends nothing, and
+              what the beta counts isn&apos;t linked to you or combined with data from other companies.
+              If you&apos;ve chosen to share analytics with app developers in your iPhone&apos;s
+              settings, Apple may send us crash reports. If you test a beta through TestFlight, Apple
+              passes on the feedback and crash reports you choose to send.
             </p>
           </section>
 
