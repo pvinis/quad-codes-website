@@ -17,7 +17,7 @@ export default function PrivacyPage() {
         </Link>
 
         <h1 className="mt-10 text-4xl font-bold tracking-[-0.035em] sm:text-5xl">Privacy Policy</h1>
-        <p className="mt-3 text-sm text-[#7a6b61]">Cropped · Last updated: 2026-12-23</p>
+        <p className="mt-3 text-sm text-[#7a6b61]">Cropped · Last updated: 2026-12-26</p>
 
         <div className="mt-10 space-y-8 text-lg leading-8 text-[#4a3f38]">
           <section>
@@ -36,9 +36,8 @@ export default function PrivacyPage() {
             </h2>
             <p>
               Cropped reads the screenshots and screen recordings you crop, finds the post in them,
-              and saves the crop to your Photos. All of that runs on the phone itself, and so does any
-              AI it uses, like Apple&apos;s on-device model. Your screenshots and crops are never
-              uploaded.
+              and saves the crop to your Photos. All of that runs on the phone itself. Your
+              screenshots and crops are never uploaded.
             </p>
             <p className="mt-4">
               It keeps your settings and how many free crops you&apos;ve used this week, on the phone.
