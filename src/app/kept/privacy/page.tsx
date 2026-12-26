@@ -161,7 +161,7 @@ export default function PrivacyPage() {
               removed, get in touch (see below) and tell us roughly what you wrote and when.
             </p>
             <p className="mt-4">
-              Kept 1.17 also has a field for your email. If you fill it in, only we see it, and we
+              The form also has a field for your email. If you fill it in, only we see it, and we
               use it only to write to you about that report. We delete it 90 days after the report
               is closed.
             </p>
