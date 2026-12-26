@@ -17,7 +17,7 @@ export default function PrivacyPage() {
         </Link>
 
         <h1 className="mt-10 text-4xl font-bold tracking-[-0.035em] sm:text-5xl">Privacy Policy</h1>
-        <p className="mt-3 text-sm text-[#7a6b61]">Last updated: 2026-12-11</p>
+        <p className="mt-3 text-sm text-[#7a6b61]">Last updated: 2026-12-26</p>
 
         <div className="mt-10 space-y-8 text-lg leading-8 text-[#4a3f38]">
           <section>
@@ -34,7 +34,10 @@ export default function PrivacyPage() {
             </p>
             <p className="mt-4">
               From version 1.15, on iPhone and iPad, you can vote on ideas for Kept and suggest your
-              own in Settings › Ideas. What you send there is kept with a random ID, never your name.
+              own in Settings › Ideas. What you send there is kept with a random ID, never your
+              name. From version 1.17, you can also report a bug in Settings. We get what you write
+              and the screenshots you pick, which can show your habits. We delete the screenshots
+              when the report is closed.
             </p>
           </section>
 
@@ -122,6 +125,49 @@ export default function PrivacyPage() {
           </section>
 
           <section>
+            <h2 className="mb-2 text-2xl font-semibold text-[#1f1a17]">Bug reports</h2>
+            <p>
+              On iPhone and iPad, Settings › Report a bug lets you tell us what went wrong. Nothing
+              is sent until you press Send.
+            </p>
+            <p className="mt-4">
+              With a report, we get what you wrote, the screenshots you picked, your device&apos;s
+              model, its version of iOS, the version and language of Kept, the same random ID as in
+              Ideas, and the country Cloudflare sees the request come from. If you sync your
+              devices, we also get how many there are, when yours last synced, and two codes that
+              let your other devices show the report too. Nobody can turn the codes back into your
+              sync key or your devices&apos; names.
+            </p>
+            <p className="mt-4">
+              Kept never adds your habits or your device&apos;s name to a report, and we don&apos;t
+              keep your IP address. A screenshot of Kept can show your habits, so add only what you
+              want us to see.
+            </p>
+            <p className="mt-4">
+              With Send Kept&apos;s log on, the report also has what Kept noted in the last day:
+              syncing, the relay and errors, with no habit names. It&apos;s on unless you turn it
+              off.
+            </p>
+            <p className="mt-4">
+              Only we read your reports, on our server at ideas.quadcodes.dev, on Cloudflare. When
+              we plan a fix, what you wrote goes into our private work list on GitHub, with your
+              device&apos;s model, its version of iOS and the version of Kept, but without the
+              screenshots or the log.
+            </p>
+            <p className="mt-4">
+              When we close a report, we delete its screenshots and its log. Cloudflare keeps a
+              history of our database for 7 days, so a week later they&apos;re gone from there too.
+              What you wrote stays, so we know what was fixed. If you&apos;d like a whole report
+              removed, get in touch (see below) and tell us roughly what you wrote and when.
+            </p>
+            <p className="mt-4">
+              Kept 1.17 also has a field for your email. If you fill it in, only we see it, and we
+              use it only to write to you about that report. We delete it 90 days after the report
+              is closed.
+            </p>
+          </section>
+
+          <section>
             <h2 className="mb-2 text-2xl font-semibold text-[#1f1a17]">Crash reports</h2>
             <p>
               When Kept crashes or runs into an error, it sends a crash report: what went wrong in the
@@ -169,9 +215,10 @@ export default function PrivacyPage() {
           <section>
             <h2 className="mb-2 text-2xl font-semibold text-[#1f1a17]">Ads and tracking</h2>
             <p>
-              Kept has no ads, and doesn&apos;t track you: nothing it sends is linked to you, combined
-              with data from other companies&apos; apps or websites, or used for advertising. If
-              you&apos;ve chosen to share analytics with app developers in your device&apos;s
+              Kept has no ads, and doesn&apos;t track you: nothing it sends is combined with data
+              from other companies&apos; apps or websites, or used for advertising. Nothing is
+              linked to you either, unless you put your email or your name in a bug report yourself.
+              If you&apos;ve chosen to share analytics with app developers in your device&apos;s
               settings, Apple or Google may also send us crash reports. If you test a beta through
               TestFlight, Apple passes on the feedback and crash reports you choose to send.
             </p>
@@ -180,10 +227,11 @@ export default function PrivacyPage() {
           <section>
             <h2 className="mb-2 text-2xl font-semibold text-[#1f1a17]">Your choices</h2>
             <p>
-              You can turn crash reports and stats off at any time in Settings › Privacy, and nothing
-              more is sent from then on. Because what&apos;s sent isn&apos;t linked to you, we
-              can&apos;t pick out one person&apos;s reports to show or delete them; if you have
-              questions, get in touch (see below).
+              You can turn crash reports and stats off at any time in Settings › Privacy, and
+              nothing more is sent from then on. Because crash reports and stats aren&apos;t linked
+              to you, we can&apos;t pick out one person&apos;s to show or delete them. An idea or a
+              bug report we can find and remove, if you tell us roughly what you wrote and when. If
+              you have questions, get in touch (see below).
             </p>
           </section>
 
