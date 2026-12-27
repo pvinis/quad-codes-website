@@ -156,9 +156,10 @@ export default function PrivacyPage() {
             </p>
             <p className="mt-4">
               When we close a report, we delete its screenshots and its log. Cloudflare keeps a
-              history of our database for 7 days, so a week later they&apos;re gone from there too.
-              What you wrote stays, so we know what was fixed. If you&apos;d like a whole report
-              removed, get in touch (see below) and tell us roughly what you wrote and when.
+              history of our database for up to 30 days, so a month later at the latest they&apos;re
+              gone from there too. What you wrote stays, so we know what was fixed. If you&apos;d
+              like a whole report removed, get in touch (see below) and tell us roughly what you
+              wrote and when.
             </p>
             <p className="mt-4">
               The form also has a field for your email. If you fill it in, only we see it, and we
