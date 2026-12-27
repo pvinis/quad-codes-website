@@ -46,7 +46,7 @@ const questions = [
   {
     question: "How do I report a bug or suggest something?",
     answer:
-      "Open Settings in Cropped. Report a bug sends us what went wrong, with screenshots if you add them. Ideas shows what others have asked for: vote, or suggest your own.",
+      "From version 1.1, both are in Cropped's Settings. Report a bug sends us what went wrong, with screenshots if you add them. Ideas shows what others have asked for: vote, or suggest your own. With version 1.0, get in touch below.",
   },
 ];
 
