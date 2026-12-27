@@ -43,6 +43,11 @@ const questions = [
     answer:
       "Open the unlock screen (Settings › More › Cropped for life) and tap Restore purchase, signed in with the same Apple Account.",
   },
+  {
+    question: "How do I report a bug or suggest something?",
+    answer:
+      "Open Settings in Cropped. Report a bug sends us what went wrong, with screenshots if you add them. Ideas shows what others have asked for: vote, or suggest your own.",
+  },
 ];
 
 export default function SupportPage() {
