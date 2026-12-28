@@ -107,9 +107,9 @@ export default function PrivacyPage() {
             <p>
               On iPhone and iPad, Settings › Ideas shows a board where you can vote on what Kept
               does next and suggest ideas, one vote per device. The board runs on our server at
-              ideas.quadcodes.dev, on Cloudflare. Opening it sends a random ID that Kept makes on
-              your device, so the board can show which votes and ideas are yours. Reading it stores
-              nothing.
+              ideas.bypavlos.dev, on Cloudflare. Older versions of Kept reach the same server at
+              ideas.quadcodes.dev. Opening it sends a random ID that Kept makes on your device, so
+              the board can show which votes and ideas are yours. Reading it stores nothing.
             </p>
             <p className="mt-4">
               When you vote, suggest an idea or report one, the board keeps what you sent, with the
@@ -159,9 +159,9 @@ export default function PrivacyPage() {
               off.
             </p>
             <p className="mt-4">
-              Only we read your reports, on our server at ideas.quadcodes.dev, on Cloudflare. When
-              we plan a fix, what you wrote goes into our private work list on GitHub, with your
-              device&apos;s model, its version of iOS and the version of Kept, but without the
+              Only we read your reports, on the same server, at ideas.bypavlos.dev, on Cloudflare.
+              When we plan a fix, what you wrote goes into our private work list on GitHub, with
+              your device&apos;s model, its version of iOS and the version of Kept, but without the
               screenshots or the log.
             </p>
             <p className="mt-4">
