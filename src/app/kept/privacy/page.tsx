@@ -23,14 +23,16 @@ export default function PrivacyPage() {
           <section>
             <h2 className="mb-2 text-2xl font-semibold text-[#1f1a17]">Summary</h2>
             <p>
-              Kept doesn&apos;t need an account, and doesn&apos;t sell or share your personal data.
-              Your habits stay on your own devices. When your devices sync through the internet, what
+              Kept doesn&apos;t need an account, and doesn&apos;t sell your personal data. Your
+              habits stay on your own devices. When your devices sync through the internet, what
               passes between them is sealed, so nothing in between, us included, can read it.
             </p>
             <p className="mt-4">
-              From version 1.1, Kept sends crash reports, and anonymous stats about how it&apos;s used
-              where you allow them. Neither ever includes your habits or your name, and you can turn
-              either off in Settings › Privacy.
+              From version 1.1, Kept sends crash reports, and anonymous stats about how it&apos;s
+              used where you allow them. Neither ever includes your habits or your name, and you can
+              turn either off in Settings › Privacy. On Android, two kits made by Google also tell
+              Google how they&apos;re used. Kept&apos;s switches don&apos;t stop that: see
+              Google&apos;s kits on Android.
             </p>
             <p className="mt-4">
               From version 1.15, on iPhone and iPad, you can vote on ideas for Kept and suggest your
@@ -54,8 +56,8 @@ export default function PrivacyPage() {
           <section>
             <h2 className="mb-2 text-2xl font-semibold text-[#1f1a17]">Syncing your devices</h2>
             <p>
-              Syncing is optional, and only starts once you pair a second device by scanning its QR
-              code. The code carries a key that only your devices hold.
+              Syncing is optional, and only starts once you show a pairing code or scan one. The
+              code carries a key that only your devices hold.
             </p>
             <p className="mt-4">
               Nearby, your devices find each other on the local network and sync directly, encrypted
@@ -87,7 +89,8 @@ export default function PrivacyPage() {
               When you name a habit, Kept can suggest an icon for it. On devices that have one, it
               asks the language model built into the device (Apple Intelligence on iPhone and iPad,
               Gemini Nano on Android). That runs on the device itself: the name isn&apos;t sent
-              anywhere.
+              anywhere. On Android, Google&apos;s kit tells Google each time Kept asks, without the
+              name: see Google&apos;s kits on Android.
             </p>
           </section>
 
@@ -102,23 +105,26 @@ export default function PrivacyPage() {
           <section>
             <h2 className="mb-2 text-2xl font-semibold text-[#1f1a17]">Ideas</h2>
             <p>
-              On iPhone and iPad, Settings › Ideas shows a board where you can vote on what Kept does
-              next and suggest ideas, one vote per device. The board runs on our server at
-              ideas.quadcodes.dev, on Cloudflare. Reading it stores nothing.
+              On iPhone and iPad, Settings › Ideas shows a board where you can vote on what Kept
+              does next and suggest ideas, one vote per device. The board runs on our server at
+              ideas.quadcodes.dev, on Cloudflare. Opening it sends a random ID that Kept makes on
+              your device, so the board can show which votes and ideas are yours. Reading it stores
+              nothing.
             </p>
             <p className="mt-4">
-              When you vote, suggest an idea or report one, the board keeps what you sent, with a
-              random ID that Kept makes on your device, the app&apos;s version, whether it&apos;s an
-              iPhone or an iPad, and the country Cloudflare sees the request come from. It never gets
-              your name, your habits, your device&apos;s name or your IP address. An idea you suggest
-              is public on the board once we approve it, with nothing that points to you. If someone
-              abuses the board, we can block their random ID, and no more ideas or votes from it get
-              in.
+              When you vote, suggest an idea or report one, the board keeps what you sent, with the
+              random ID, the app&apos;s version, and whether it&apos;s an iPhone or an iPad. It
+              never gets your name, your habits or your device&apos;s name, and it doesn&apos;t keep
+              your IP address. The random ID usually stays the same if you delete Kept and install
+              it again. An idea you suggest is public on the board once we approve it, with nothing
+              that points to you. If someone abuses the board, we can block their random ID, and no
+              more ideas or votes from it get in.
             </p>
             <p className="mt-4">
               Once you&apos;ve voted or suggested something, and only while anonymous stats are on,
               Kept also tells the board on each day you open it, so we can see how many voters still
-              use Kept. The board keeps those days for 90 days.
+              use Kept. The board keeps those days for 90 days. When you open Kept, it also looks
+              for news about your ideas and votes, which stores nothing.
             </p>
             <p className="mt-4">
               You choose to send all of this, by voting or posting. If you&apos;d like an idea you
@@ -130,15 +136,17 @@ export default function PrivacyPage() {
             <h2 className="mb-2 text-2xl font-semibold text-[#1f1a17]">Bug reports</h2>
             <p>
               On iPhone and iPad, Settings › Report a bug lets you tell us what went wrong. Nothing
-              is sent until you press Send.
+              you write or pick is sent until you press Send. When you open it, Kept asks our server
+              how your earlier reports are doing, with the same random ID as in Ideas and, if you
+              sync your devices, a code they share. Once you&apos;ve sent a report, it also asks
+              when you open Kept. Asking stores nothing.
             </p>
             <p className="mt-4">
               With a report, we get what you wrote, the screenshots you picked, your device&apos;s
-              model, its version of iOS, the version and language of Kept, the same random ID as in
-              Ideas, and the country Cloudflare sees the request come from. If you sync your
-              devices, we also get how many there are, when yours last synced, and two codes that
-              let your other devices show the report too. Nobody can turn the codes back into your
-              sync key or your devices&apos; names.
+              model, its version of iOS, the version and language of Kept, and the same random ID as
+              in Ideas. If you sync your devices, we also get how many there are, when yours last
+              synced, and two codes that let your other devices show the report too. Nobody can turn
+              the codes back into your sync key or your devices&apos; names.
             </p>
             <p className="mt-4">
               Kept never adds your habits or your device&apos;s name to a report, and we don&apos;t
@@ -173,10 +181,17 @@ export default function PrivacyPage() {
           <section>
             <h2 className="mb-2 text-2xl font-semibold text-[#1f1a17]">Crash reports</h2>
             <p>
-              When Kept crashes or runs into an error, it sends a crash report: what went wrong in the
-              app&apos;s code and what the app was doing, the app&apos;s version, the version of iOS or
-              Android, and the device&apos;s model. It never includes your habits, your device&apos;s
-              name or your sync key. Sentry processes crash reports for us, in the United States, under the safeguards EU law requires for such transfers, and keeps them for 30 days.
+              When Kept crashes, freezes or runs into an error, it sends a crash report: what went
+              wrong in the app&apos;s code and what the app was doing, the app&apos;s version, the
+              version of iOS or Android, and the device&apos;s model and state, like its memory,
+              storage, battery and kind of connection. On Android it also says which permissions
+              Kept has, and which store it came from. It never includes your habits, your
+              device&apos;s name or your sync key. Versions before 1.20 also send the random name of
+              the folder Kept is installed in, which can show that several reports came from the
+              same installation, and your device&apos;s language (on iPhone and iPad also its
+              region, calendar and time format). Sentry processes crash reports for us, in the
+              United States, under the safeguards EU law requires for such transfers, and keeps them
+              for 30 days.
             </p>
             <p className="mt-4">
               Crash reports are on from the start, so we can fix what breaks; we rely on our
@@ -194,33 +209,88 @@ export default function PrivacyPage() {
             <ul className="mt-4 list-disc space-y-1 pl-6">
               <li>the app&apos;s version, and the version of iOS or Android</li>
               <li>whether it runs on a phone, a tablet or a foldable</li>
-              <li>your App Store country, or your phone&apos;s region on Android, and its language</li>
+              <li>
+                your App Store country, or on Android the region set on your phone (your SIM
+                card&apos;s country if there&apos;s none), and the language your device is set to
+              </li>
               <li>how many habits you have, on what kinds of schedules, and how many have reminders</li>
-              <li>how many devices you&apos;ve paired, and whether they&apos;re iPhones or Android phones</li>
+              <li>
+                how many devices you&apos;ve paired, whether they&apos;re iPhones or Android phones,
+                and whether they synced that day
+              </li>
               <li>which features you use, like checking off, skipping a day, pausing, widgets and reminders</li>
+              <li>
+                a few of your settings: the hour your day ends, the day your week starts, the app
+                icon, and whether Kept shows its wide layout
+              </li>
             </ul>
             <p className="mt-4">
-              They carry a random ID that isn&apos;t tied to you, and starts fresh every year. They
-              never include your habits&apos; names, notes or history, your device&apos;s name, your
-              sync key, your location or your IP address. PostHog processes them for us in the EU, and
-              keeps them for up to 25 months.
+              They carry a random ID that isn&apos;t tied to you, and starts fresh every 13 months.
+              They never include your habits&apos; names, notes or history, your device&apos;s name,
+              your sync key, your location or your IP address. PostHog processes them for us in the
+              EU, and keeps them for up to 25 months.
             </p>
             <p className="mt-4">
-              In the EU and the EEA, Brazil, South Korea, India and China, Kept asks before sending any
-              stats, and sends none unless you say yes: there, we rely on your consent. Everywhere
-              else, Kept tells you once, after you&apos;ve used it a few times, and sends them unless
-              you turn them off: there, we rely on our legitimate interest in improving Kept. Either
-              way, Settings › Privacy has a switch, and &ldquo;What&apos;s shared&rdquo; there lists
-              exactly what&apos;s sent.
+              In the EU and the EEA, Brazil, South Korea, India and China, Kept asks before sending
+              any of these stats, and sends none of them unless you say yes: there, we rely on your
+              consent. Everywhere else, Kept tells you once, after you&apos;ve used it a few times,
+              and sends them unless you turn them off: there, we rely on our legitimate interest in
+              improving Kept. Either way, Settings › Privacy has a switch, and &ldquo;What&apos;s
+              shared&rdquo; there lists what&apos;s sent. Before version 1.20, that list leaves some
+              of it out.
+            </p>
+          </section>
+
+          <section>
+            <h2 className="mb-2 text-2xl font-semibold text-[#1f1a17]">Google&apos;s kits on Android</h2>
+            <p>
+              On Android, Kept has two kits made by Google, both part of its ML Kit: one reads the
+              QR code when you scan it, the other asks Gemini Nano for an icon. They do that work on
+              your phone, so Google doesn&apos;t get what the camera sees or the names you type. But
+              the kits do tell Google how they&apos;re used, each time you open the code scanner and
+              each time Kept looks for an icon that its own list doesn&apos;t have.
+            </p>
+            <p className="mt-4">
+              Google then gets what the kit did, how long it took and whether it failed; your
+              phone&apos;s maker, model and version of Android; its language, region and time zone;
+              your carrier and the kind of connection; the version of Kept; and a random ID for that
+              installation of Kept. Like any server, Google&apos;s also sees your IP address. Google
+              says it uses this to measure and improve the kits, to fix them and to spot misuse, and
+              that the ID isn&apos;t meant to identify you or your phone.
+            </p>
+            <p className="mt-4">
+              We don&apos;t get any of this, so we can&apos;t show it to you or delete it. The kits
+              have no switch we can offer you, and turning off crash reports and stats in Kept
+              doesn&apos;t stop them. Google lists what its kits can collect at{" "}
+              <a
+                href="https://developers.google.com/ml-kit/android-data-disclosure"
+                className={`${link} break-words`}
+              >
+                developers.google.com/ml-kit/android-data-disclosure
+              </a>
+              , and its privacy policy, at{" "}
+              <a href="https://policies.google.com/privacy" className={`${link} break-words`}>
+                policies.google.com/privacy
+              </a>
+              , covers what it does with it. Kept on iPhone and iPad doesn&apos;t have these kits.
             </p>
           </section>
 
           <section>
             <h2 className="mb-2 text-2xl font-semibold text-[#1f1a17]">Ads and tracking</h2>
             <p>
-              Kept has no ads, and doesn&apos;t track you: nothing it sends is combined with data
-              from other companies&apos; apps or websites, or used for advertising. Nothing is
-              linked to you either, unless you put your email or your name in a bug report yourself.
+              Kept has no ads, and doesn&apos;t track you: nothing we get from it is combined with
+              data from other companies&apos; apps or websites, or used for advertising.
+            </p>
+            <p className="mt-4">
+              Crash reports and stats aren&apos;t linked to you. Your votes, ideas and bug reports,
+              and, while stats are on, the days you open Kept after voting or suggesting something,
+              are linked to the random ID, not to your name. If you sync your devices, their bug
+              reports are also linked to each other, by a code described under Bug reports. We only
+              learn who you are if you put your email, your name, or a screenshot that shows who you
+              are, in an idea or a bug report yourself.
+            </p>
+            <p className="mt-4">
               If you&apos;ve chosen to share analytics with app developers in your device&apos;s
               settings, Apple or Google may also send us crash reports. If you test a beta through
               TestFlight, Apple passes on the feedback and crash reports you choose to send.
@@ -230,11 +300,12 @@ export default function PrivacyPage() {
           <section>
             <h2 className="mb-2 text-2xl font-semibold text-[#1f1a17]">Your choices</h2>
             <p>
-              You can turn crash reports and stats off at any time in Settings › Privacy, and
-              nothing more is sent from then on. Because crash reports and stats aren&apos;t linked
-              to you, we can&apos;t pick out one person&apos;s to show or delete them. An idea or a
-              bug report we can find and remove, if you tell us roughly what you wrote and when. If
-              you have questions, get in touch (see below).
+              You can turn crash reports and stats off at any time in Settings › Privacy, and no
+              more of them are sent from then on. That doesn&apos;t stop what Google&apos;s kits
+              send on Android. Because crash reports and stats aren&apos;t linked to you, we
+              can&apos;t pick out one person&apos;s to show or delete them. An idea or a bug report
+              we can find and remove, if you tell us roughly what you wrote and when. If you have
+              questions, get in touch (see below).
             </p>
           </section>
 
