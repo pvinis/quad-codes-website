@@ -17,7 +17,7 @@ export default function PrivacyPage() {
         </Link>
 
         <h1 className="mt-10 text-4xl font-bold tracking-[-0.035em] sm:text-5xl">Privacy Policy</h1>
-        <p className="mt-3 text-sm text-[#7a6b61]">Last updated: 2026-12-26</p>
+        <p className="mt-3 text-sm text-[#7a6b61]">Last updated: 2026-12-28</p>
 
         <div className="mt-10 space-y-8 text-lg leading-8 text-[#4a3f38]">
           <section>
@@ -111,7 +111,9 @@ export default function PrivacyPage() {
               random ID that Kept makes on your device, the app&apos;s version, whether it&apos;s an
               iPhone or an iPad, and the country Cloudflare sees the request come from. It never gets
               your name, your habits, your device&apos;s name or your IP address. An idea you suggest
-              is public on the board once we approve it, with nothing that points to you.
+              is public on the board once we approve it, with nothing that points to you. If someone
+              abuses the board, we can block their random ID, and no more ideas or votes from it get
+              in.
             </p>
             <p className="mt-4">
               Once you&apos;ve voted or suggested something, and only while anonymous stats are on,
