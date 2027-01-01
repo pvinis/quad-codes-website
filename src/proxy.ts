@@ -4,7 +4,7 @@ const HOUR_BELL_SUBDOMAIN = "hour-bell.";
 const HOUR_BELL_PATH = "/hour-bell";
 const APP_PATHS = [HOUR_BELL_PATH, "/kept"];
 
-export function middleware(request: NextRequest) {
+export function proxy(request: NextRequest) {
   const url = request.nextUrl;
   const host = request.headers.get("host") ?? url.host;
   const hostname = host.split(":")[0]?.toLowerCase() ?? url.hostname.toLowerCase();
