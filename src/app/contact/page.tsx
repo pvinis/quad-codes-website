@@ -10,7 +10,7 @@ export default function ContactPage() {
   return (
     <main className="min-h-screen bg-[#f6f3ea] px-6 py-10 text-[#1f2937]">
       <section className="mx-auto flex min-h-[calc(100vh-5rem)] max-w-xl flex-col justify-center">
-        <Link href="/" className="text-sm font-medium text-muted-foreground hover:text-foreground">
+        <Link href="/" className="text-sm font-medium text-muted-foreground hover:text-foreground" prefetch={false}>
           ← Quad.codes
         </Link>
 
