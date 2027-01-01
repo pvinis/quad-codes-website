@@ -100,7 +100,7 @@ function Fact({ label, children }: { label: string; children: React.ReactNode })
 
 function A({ href, children }: { href: string; children: React.ReactNode }) {
   return (
-    <Link href={href} className="font-medium underline underline-offset-4">
+    <Link href={href} className="font-medium underline underline-offset-4" prefetch={false}>
       {children}
     </Link>
   );
