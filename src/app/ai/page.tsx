@@ -128,7 +128,7 @@ export default function AiInfoPage() {
       />
 
       <article className="mx-auto max-w-3xl">
-        <Link href="/" className="text-sm font-medium text-muted-foreground hover:text-foreground">
+        <Link href="/" className="text-sm font-medium text-muted-foreground hover:text-foreground" prefetch={false}>
           ← Quad.codes
         </Link>
 
